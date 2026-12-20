@@ -124,7 +124,7 @@ b,strong{font-weight:700}
 
 /* ---------- cover / closing ---------- */
 .hero-s .wrap{justify-content:center}
-.hero{position:relative;z-index:2;max-width:min(46vw,760px)}
+.hero{position:relative;z-index:2;max-width:min(760px,calc(100vw - 3*var(--col) - 2*var(--g) - clamp(14px,4vw,80px) - var(--px) - 48px))}
 .hero h1{margin:.38em 0 0;font:900 var(--h1)/.9 var(--display);font-stretch:85%;letter-spacing:-.035em;word-spacing:.12em;text-transform:uppercase}
 .hero h1 .m{display:block;overflow:hidden;padding:0 .1em .05em 0;margin-bottom:-.05em}
 .hero h1 .ln{display:block}
@@ -258,7 +258,7 @@ b,strong{font-weight:700}
 .pfoot{display:flex;justify-content:space-between;margin-top:1em;font-size:var(--fs-xs);color:var(--muted)}
 
 /* ---------- responsive ---------- */
-@media (max-width:1000px){
+@media (max-width:1100px){
   .sh{grid-template-columns:1fr}
   .g-case,.g-er,.g-log,.g-data,.g-q,.g-2{grid-template-columns:1fr;grid-template-rows:none}
   .g-case>.span{grid-row:auto}
